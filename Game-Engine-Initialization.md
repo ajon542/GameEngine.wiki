@@ -1,1 +1,1 @@
-Initialization
+The game engine initialization is driven by the WPF architecture. The MainWindow view is the point of entry. This goes on to initialize each of the view models and the views in sequence. Once the SceneView is initialized, the OpenGL context is created and from there the system is ready to go.
