@@ -1,23 +1,22 @@
 --------------------------------------------------------------------
 Initialization
 --------------------------------------------------------------------
-`
-[ INFO] .ctor(MainWindow.xaml.cs:46) | Welcome to the Game Engine
-[ INFO] .ctor(SceneViewModel.cs:52) | Creating scene view model
-[ INFO] .ctor(Renderer.cs:17) | 
-[ INFO] .ctor(SceneView.xaml.cs:28) | Creating scene view
-[ INFO] .ctor(OpenGLControl.xaml.cs:145) | Creating open gl control view
-[ INFO] OnHostInitialized(OpenGLControl.xaml.cs:200) | 
-[ INFO] SetupTimer(OpenGLControl.xaml.cs:166) | 
-[ INFO] OnLoaded(OpenGLControl.xaml.cs:185) | 
-[ INFO] Initialized(SceneViewModel.cs:114) | Initializing scene view model [loaded=False]
-[ INFO] .ctor(Material.cs:33) | 
-[ INFO] .ctor(ShaderProgram.cs:62) | Creating shader programs vs=Core/Shaders/per-pixel-vert.glsl fs=Core/Shaders/per-pixel-frag.glsl
-[ INFO] LoadShader(ShaderProgram.cs:97) | Loading shader type=VertexShader
-[ INFO] LoadShader(ShaderProgram.cs:97) | Loading shader type=FragmentShader
-[ INFO] .ctor(ShaderProgram.cs:86) | Shader program creation complete
-[ INFO] Initialize(Renderer.cs:22) | 
-[ INFO] Initialize(Material.cs:44) | 
+- [ INFO] .ctor(MainWindow.xaml.cs:46) | Welcome to the Game Engine
+- [ INFO] .ctor(SceneViewModel.cs:52) | Creating scene view model
+- [ INFO] .ctor(Renderer.cs:17) | 
+- [ INFO] .ctor(SceneView.xaml.cs:28) | Creating scene view
+- [ INFO] .ctor(OpenGLControl.xaml.cs:145) | Creating open gl control view
+- [ INFO] OnHostInitialized(OpenGLControl.xaml.cs:200) | 
+- [ INFO] SetupTimer(OpenGLControl.xaml.cs:166) | 
+- [ INFO] OnLoaded(OpenGLControl.xaml.cs:185) | 
+- [ INFO] Initialized(SceneViewModel.cs:114) | Initializing scene view model [loaded=False]
+- [ INFO] .ctor(Material.cs:33) | 
+-[ INFO] .ctor(ShaderProgram.cs:62) | Creating shader programs vs=Core/Shaders/per-pixel-vert.glsl fs=Core/Shaders/per-pixel-frag.glsl
+- [ INFO] LoadShader(ShaderProgram.cs:97) | Loading shader type=VertexShader
+- [ INFO] LoadShader(ShaderProgram.cs:97) | Loading shader type=FragmentShader
+- [ INFO] .ctor(ShaderProgram.cs:86) | Shader program creation complete
+- [ INFO] Initialize(Renderer.cs:22) | 
+- [ INFO] Initialize(Material.cs:44) | 
 `
 
 
