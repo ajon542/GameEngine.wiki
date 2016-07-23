@@ -1,6 +1,7 @@
 --------------------------------------------------------------------
 Initialization
 --------------------------------------------------------------------
+`
 [ INFO] .ctor(MainWindow.xaml.cs:46) | Welcome to the Game Engine
 [ INFO] .ctor(SceneViewModel.cs:52) | Creating scene view model
 [ INFO] .ctor(Renderer.cs:17) | 
@@ -17,6 +18,8 @@ Initialization
 [ INFO] .ctor(ShaderProgram.cs:86) | Shader program creation complete
 [ INFO] Initialize(Renderer.cs:22) | 
 [ INFO] Initialize(Material.cs:44) | 
+`
+
 
 --------------------------------------------------------------------
 Close SceneView Window
