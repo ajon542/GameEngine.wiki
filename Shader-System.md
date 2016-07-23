@@ -5,5 +5,8 @@ Examples
 - Gouraud (per vertex)
 - Phong (per pixel)
 - Textures
-- Normal/bump map
-- Blending
+- Normal Maps
+- Transparency and Blend Modes
+- Multiple Lights
+- Stencil Buffer
+- Geometry Shaders
