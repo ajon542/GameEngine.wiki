@@ -1,0 +1,6 @@
+The user interface to the game engine is essential to making development of games as easy as possible. Taking on the design and implementation of the user interface is going to be a huge part of this project. Some of the immediate things to address would be having the ability to:
+
+1. Move objects around the scene.
+2. Save and load scenes.
+3. Inspect game object properties after selecting it (position, scale, rotation etc).
+4. Display assets in a window/tab.
