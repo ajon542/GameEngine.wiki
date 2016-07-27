@@ -8,6 +8,3 @@ Scene rendering involves traversing the scene hierarchy, visiting and rendering 
 - A game object model matrix shall not be modified.
 - The scene hierarchy shall not be modified while it is being rendered.
 
-## Use Cases
-Setup scene with a game object 'A' with single child 'B'.
-Translate 'A'. When scene is rendered, 'B' should translate, scale or rotate with respect to 'A'. The model matrix for 'B' should remain untouched.
