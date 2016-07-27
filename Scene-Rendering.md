@@ -1,4 +1,4 @@
-Scene rendering involves traversing the scene hierarchy, visiting and rendering each game object. The scene hierarchy is essentially a tree of game objects.
+Scene rendering involves traversing the scene hierarchy, visiting and rendering each render-able game object. The scene hierarchy is essentially a tree of game objects.
 
 ## Requirements
 - A game object shall be translated with respect to it's parent.
@@ -11,6 +11,3 @@ Scene rendering involves traversing the scene hierarchy, visiting and rendering 
 ## Use Cases
 Setup scene with a game object 'A' with single child 'B'.
 Translate 'A'. When scene is rendered, 'B' should translate, scale or rotate with respect to 'A'. The model matrix for 'B' should remain untouched.
-
-## Open Questions
-- Does the traversal/rendering order matter? (Pre/Post/In-fix)
