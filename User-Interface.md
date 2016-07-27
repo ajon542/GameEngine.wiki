@@ -5,4 +5,4 @@ The user interface to the game engine is essential to making development of game
 3. Inspect game object properties after selecting it (position, scale, rotation etc).
 4. Display assets in a window/tab.
 
-The user interface (if one can call it that) currently sucks! Minimal time has been spent on it and is no more than a tab switching monstrosity.
+The user interface (if one can call it that) currently sucks! Minimal time has been spent on it and is no more than a tab switching monstrosity. Trying to figure out the interaction of WPF and OpenGLControl has sucked a huge amount of time from this project.
