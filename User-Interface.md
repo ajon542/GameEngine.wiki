@@ -5,7 +5,7 @@ Rolling my own UI is out of the question for one main reason, I'm simply not int
 Some of the immediate things to address would be having the ability to:
 - Move objects around the scene.
 - Save and load scenes.
-- Inspect game object properties after selecting it (position, scale, rotation etc).
+- Inspect and set game object properties after selecting it (position, scale, rotation etc).
 - Display assets in a window/tab.
 
 The user interface (if one can call it that) currently sucks! Maximal time has been spent on it and is no more than a tab switching monstrosity. Trying to figure out the interaction of WPF and OpenGLControl has sucked a huge amount of time from this project, and it is still causing issues. The only real issue is going to be with the OpenGLControl and getting it to work when switching tabs. Once this is resolved, the rest of the UI will be a piece of cake. There is really no reason to change direction.
