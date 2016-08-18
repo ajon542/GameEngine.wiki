@@ -9,3 +9,5 @@ Some of the immediate things to address would be having the ability to:
 - Display assets in a window/tab.
 
 The user interface (if one can call it that) currently sucks! Maximal time has been spent on it and is no more than a tab switching monstrosity. Trying to figure out the interaction of WPF and OpenGLControl has sucked a huge amount of time from this project, and it is still causing issues. That being said, the only real issue is going to be with the OpenGLControl and getting it to work when switching tabs. Once this is resolved, the rest of the UI will be business as normal.
+
+===Use Cases===
